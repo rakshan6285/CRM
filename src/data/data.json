@@ -1,0 +1,243 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "demo@gmail.com",
+      "password": "demo@123",
+      "phone": "9876543210",
+      "role": "admin",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "email": "john@crm.com",
+      "password": "john123",
+      "phone": "9876543211",
+      "role": "user",
+      "createdAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Sarah Smith",
+      "email": "sarah@crm.com",
+      "password": "sarah123",
+      "phone": "9876543212",
+      "role": "user",
+      "createdAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Michael Brown",
+      "email": "michael@crm.com",
+      "password": "mike123",
+      "phone": "9876543213",
+      "role": "user",
+      "createdAt": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Priya Verma",
+      "email": "priya@crm.com",
+      "password": "priya123",
+      "phone": "9876543214",
+      "role": "user",
+      "createdAt": "2024-01-05T00:00:00.000Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Acme Corporation",
+      "email": "contact@acme.com",
+      "phone": "9123456789",
+      "company": "Acme Corp",
+      "location": "Mumbai",
+      "assignedTo": 1,
+      "createdAt": "2024-01-10T00:00:00.000Z",
+      "updatedAt": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Tech Solutions Ltd",
+      "email": "info@techsolutions.com",
+      "phone": "9123456790",
+      "company": "Tech Solutions",
+      "location": "New York",
+      "assignedTo": 2,
+      "createdAt": "2024-01-11T00:00:00.000Z",
+      "updatedAt": "2024-01-11T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Global Enterprises",
+      "email": "hello@globalent.com",
+      "phone": "9123456791",
+      "company": "Global Enterprises",
+      "location": "London",
+      "assignedTo": 1,
+      "createdAt": "2024-01-12T00:00:00.000Z",
+      "updatedAt": "2024-01-12T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Future Tech Pvt Ltd",
+      "email": "sales@futuretech.com",
+      "phone": "9123456792",
+      "company": "Future Tech",
+      "location": "Singapore",
+      "assignedTo": 3,
+      "createdAt": "2024-01-13T00:00:00.000Z",
+      "updatedAt": "2024-01-13T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "BrightSoft Solutions",
+      "email": "support@brightsoft.com",
+      "phone": "9123456793",
+      "company": "BrightSoft",
+      "location": "Dubai",
+      "assignedTo": 4,
+      "createdAt": "2024-01-14T00:00:00.000Z",
+      "updatedAt": "2024-01-14T00:00:00.000Z"
+    }
+  ],
+  "leads": [
+    {
+      "id": 1,
+      "customerId": 1,
+      "title": "Website Redesign Project",
+      "mobile": "9123456789",
+      "email": "contact@acme.com",
+      "companyName": "Acme Corp",
+      "location": "Mumbai",
+      "product": "Web Development",
+      "assignedTo": 1,
+      "status": "Contacted",
+      "remarks": "Client interested in complete website overhaul",
+      "nextDueDate": "2025-10-15T00:00:00.000Z",
+      "value": "250000",
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "updatedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "customerId": 2,
+      "title": "Mobile App Development",
+      "mobile": "9123456790",
+      "email": "info@techsolutions.com",
+      "companyName": "Tech Solutions",
+      "location": "New York",
+      "product": "Mobile App",
+      "assignedTo": 2,
+      "status": "Qualified",
+      "remarks": "iOS and Android app required",
+      "nextDueDate": "2025-10-20T00:00:00.000Z",
+      "value": "500000",
+      "createdAt": "2024-01-16T00:00:00.000Z",
+      "updatedAt": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "customerId": 3,
+      "title": "Digital Marketing Campaign",
+      "mobile": "9123456791",
+      "email": "hello@globalent.com",
+      "companyName": "Global Enterprises",
+      "location": "London",
+      "product": "Digital Marketing",
+      "assignedTo": 1,
+      "status": "Proposal Sent",
+      "remarks": "6-month campaign for product launch",
+      "nextDueDate": "2025-10-10T00:00:00.000Z",
+      "value": "150000",
+      "createdAt": "2024-01-17T00:00:00.000Z",
+      "updatedAt": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "customerId": 1,
+      "title": "Cloud Migration Services",
+      "mobile": "9123456789",
+      "email": "contact@acme.com",
+      "companyName": "Acme Corp",
+      "location": "Mumbai",
+      "product": "Cloud Services",
+      "assignedTo": 2,
+      "status": "New",
+      "remarks": "Moving infrastructure to AWS",
+      "nextDueDate": "2025-10-25T00:00:00.000Z",
+      "value": "800000",
+      "createdAt": "2024-01-18T00:00:00.000Z",
+      "updatedAt": "2024-01-18T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "customerId": 4,
+      "title": "E-commerce Store Setup",
+      "mobile": "9123456792",
+      "email": "sales@futuretech.com",
+      "companyName": "Future Tech",
+      "location": "Singapore",
+      "product": "E-commerce Solutions",
+      "assignedTo": 3,
+      "status": "Negotiation",
+      "remarks": "Custom Shopify store with integrations",
+      "nextDueDate": "2025-10-18T00:00:00.000Z",
+      "value": "350000",
+      "createdAt": "2024-01-19T00:00:00.000Z",
+      "updatedAt": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "customerId": 5,
+      "title": "AI Chatbot Development",
+      "mobile": "9123456793",
+      "email": "support@brightsoft.com",
+      "companyName": "BrightSoft",
+      "location": "Dubai",
+      "product": "AI/ML Solutions",
+      "assignedTo": 4,
+      "status": "New",
+      "remarks": "Smart chatbot for customer support",
+      "nextDueDate": "2025-10-30T00:00:00.000Z",
+      "value": "600000",
+      "createdAt": "2024-01-20T00:00:00.000Z",
+      "updatedAt": "2024-01-20T00:00:00.000Z"
+    }
+  ],
+  "locations": [
+    "Mumbai",
+    "New York",
+    "London",
+    "Singapore",
+    "Dubai",
+    "Tokyo",
+    "San Francisco",
+    "Bangalore",
+    "Delhi",
+    "Hong Kong"
+  ],
+  "productsServices": [
+    "Web Development",
+    "Mobile App",
+    "Digital Marketing",
+    "Cloud Services",
+    "Consulting",
+    "UI/UX Design",
+    "SEO Services",
+    "E-commerce Solutions",
+    "Data Analytics",
+    "AI/ML Solutions"
+  ],
+  "leadStatuses": [
+    "New",
+    "Contacted",
+    "Qualified",
+    "Proposal Sent",
+    "Negotiation",
+    "Converted",
+    "Lost"
+  ]
+}
